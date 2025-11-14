@@ -1,16 +1,24 @@
-# React + Vite
+# TaskManager React Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Описание проекта
 
-Currently, two official plugins are available:
+React приложение для управления задачами (Task Manager) с возможностью добавления, отслеживания и удаления задач.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Функциональность
 
-## React Compiler
+### ✅ Реализованные возможности:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Добавление задач** - форма для создания новых задач
+- **Отслеживание даты** - возможность установить срок выполнения задачи
+- **Удаление задач** - кнопка для удаления ненужных задач
+- **Список задач** - отображение всех активных задач
+- **Локальное состояние** - управление состоянием через React hooks
 
-## Expanding the ESLint configuration
+### 🛠 Технологии:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** - функциональные компоненты с хуками
+- **useState** - управление состоянием задач
+- **CSS Modules** - изолированные стили для компонентов
+- **UUID** - генерация уникальных идентификаторов для задач
+
+## Структура компонентов
