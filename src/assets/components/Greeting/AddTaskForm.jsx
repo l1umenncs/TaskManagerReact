@@ -13,7 +13,7 @@ const AddTaskForm = ({ addTask }) => {
     }
 
     const handleSubmit = (e) => {
-        e.preventDefault() // ← Это самая важная строка!
+        e.preventDefault() 
         addTask(userInput, dueDate)
         setUserInput("")
         setDueDate("")
@@ -32,7 +32,7 @@ const AddTaskForm = ({ addTask }) => {
                 value={dueDate}
                 onChange={handleDateChange}
             />
-            <button type="submit">add</button> {/* Лучше использовать button вместо input */}
+            <button type="submit">add</button> 
         </form>
     )
 }
